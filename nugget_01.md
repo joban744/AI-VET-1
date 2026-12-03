@@ -38,7 +38,7 @@ AI can support your learning and help you solve problems. However, human knowled
 Artificial Intelligence can support people in learning, problem-solving and decision-making.
 
 Artificial Intelligence refers to computer systems that perform tasks that normally require human intelligence.
-
+  https://www.ibm.com/think/topics/predictive-maintenance
 Examples include recognising patterns, answering questions and analysing information.
 
 ## Applications of AI in VET
