@@ -138,8 +138,7 @@ Think of one practical workplace example and explain how a human would check the
 - LiaScript Documentation.
   https://liascript.github.io/
 
-<!-- CHECK: Verify references and add sources supporting the technical examples before submission. -->
-
+https://www.ibm.com/think/topics/predictive-maintenance
 ## Licence and AI Declaration
 
 Licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
@@ -148,4 +147,4 @@ https://creativecommons.org/licenses/by/4.0/
 
 Author: Joban SINGH
 
-AI declaration: ChatGPT was used to support content development, learning design, quiz creation and LiaScript formatting. The author is responsible for reviewing, correctin
+AI declaration: ChatGPT was used to support content development, learning design, quiz creation and LiaScript formatting. The author is responsible for reviewing, correcting and verifying the final learning material.
